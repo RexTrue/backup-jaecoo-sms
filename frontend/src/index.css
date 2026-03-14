@@ -32,8 +32,10 @@ a {
 
 /* NAVBAR */
 .landing-navbar {
-  position: sticky;
+  position: absolute;
   top: 0;
+  left: 0;
+  right: 0;
   z-index: 1000;
   width: 100%;
   background: rgba(245, 245, 245, 0.92);
@@ -96,7 +98,7 @@ a {
 .landing-hero {
   position: relative;
   flex: 1;
-  min-height: calc(100dvh - 72px - 116px);
+  min-height: 100dvh;
   background-image: url("/assets/landing-hero.jpg");
   background-size: cover;
   background-position: center;
@@ -106,7 +108,7 @@ a {
 .landing-hero__overlay {
   position: absolute;
   inset: 0;
-  background: rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.5);
 }
 
 .landing-hero__inner {
@@ -114,9 +116,9 @@ a {
   z-index: 1;
   max-width: 1280px;
   margin: 0 auto;
-  min-height: calc(100dvh - 72px - 116px);
+  min-height: 100dvh;
   width: 100%;
-  padding: 32px;
+  padding: 80px 32px 32px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -241,12 +243,12 @@ a {
   }
 
   .landing-hero {
-    min-height: calc(100dvh - 68px - 106px);
+    min-height: 100dvh;
   }
 
   .landing-hero__inner {
-    min-height: calc(100dvh - 68px - 106px);
-    padding: 28px 24px;
+    min-height: 100dvh;
+    padding: 80px 24px 28px;
   }
 
   .landing-hero__content {
