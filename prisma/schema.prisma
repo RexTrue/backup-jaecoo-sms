@@ -9,10 +9,12 @@ datasource db {
 enum StatusServis {
   ANTRIAN
   DIKERJAKAN
+  TEST_DRIVE
   SELESAI
   DIAMBIL
+  TERKENDALA
 }
-
+  
 enum Role {
   MEKANIK
   FRONTLINE
